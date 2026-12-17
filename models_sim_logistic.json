@@ -1,0 +1,77 @@
+{
+  "features": [
+    "speed_mean_carry",
+    "wr_p_med_carry"
+  ],
+  "feature_extraction": "raw_carry_before_release",
+  "regularization_C": 0.1,
+  "threshold": 0.5,
+  "min": [
+    0.2133420135893177,
+    -0.0688
+  ],
+  "max": [
+    0.4427321768662736,
+    0.1937
+  ],
+  "mean": [
+    0.31483949108766907,
+    0.04348372093023256
+  ],
+  "scale": [
+    0.05787353644127711,
+    0.06961172692649968
+  ],
+  "coef": [
+    0.0903348788693726,
+    -0.31517844038043086
+  ],
+  "intercept": -0.5396391090871481,
+  "trial_count": 43,
+  "successful_trials": 16,
+  "training_episodes": [
+    "episode_000003",
+    "episode_000004",
+    "episode_000006",
+    "episode_000007",
+    "episode_000009",
+    "episode_000011",
+    "episode_000012",
+    "episode_000013",
+    "episode_000014",
+    "episode_000015",
+    "episode_000016",
+    "episode_000017",
+    "episode_000018",
+    "episode_000019",
+    "episode_000021",
+    "episode_000022",
+    "episode_000023",
+    "episode_000024",
+    "episode_000025",
+    "episode_000026",
+    "episode_000027",
+    "episode_000029",
+    "episode_000030",
+    "episode_000031",
+    "episode_000033",
+    "episode_000034",
+    "episode_000035",
+    "episode_000036",
+    "episode_000037",
+    "episode_000038",
+    "episode_000040",
+    "episode_000041",
+    "episode_000042",
+    "episode_000045",
+    "episode_000046",
+    "episode_000047",
+    "episode_000048",
+    "episode_000049",
+    "episode_000050",
+    "episode_000051",
+    "episode_000052",
+    "episode_000053",
+    "episode_000055"
+  ]
+}

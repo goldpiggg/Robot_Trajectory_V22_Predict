@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# 실행 결과 (predict.py / train.py 가 생성)
+results/
+features_v4.csv
+report_v4*.md
+
+# 학습 데이터는 저장소에 포함하지 않음
+data/
+*.zip
+
+# OS / 에디터
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

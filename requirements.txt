@@ -1,0 +1,9 @@
+# 12/11 학습 환경 그대로 (Python 3.14.7). models_v4.joblib 은 scikit-learn 버전이 다르면 안 열리거나 경고가 날 수 있다.
+numpy==2.5.4
+pandas==3.1.1
+scikit-learn==1.7.2
+scipy==1.18.1
+joblib==1.6.0
+# 아래는 train.py 보고서·그림에만 필요 (predict.py 에는 필요 없음)
+matplotlib==3.11.2
+tabulate==0.10.0
